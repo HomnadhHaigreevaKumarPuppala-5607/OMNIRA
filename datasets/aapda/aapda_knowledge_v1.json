@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "packId": "aapda-en-te-v1",
+  "version": "1.0.0",
+  "publisher": "ZeroAI Omni Disaster Preparedness Curation",
+  "license": "CC-BY-4.0 (NDMA/SDMA Public Safety Summaries)",
+  "lastReviewedDate": "2026-12-11",
+  "reviewStatus": "reviewed",
+  "guides": [
+    {
+      "id": "guide-flood-en",
+      "category": "flood",
+      "lang": "en",
+      "title": "Flood Preparedness & Immediate Safety",
+      "instructions": "Move to higher ground immediately if water rises. Switch off main electricity and gas. Never walk or drive through moving floodwater. Keep emergency kit, drinking water, and documents in a waterproof bag.",
+      "source": "NDMA Flood Safety Guidelines",
+      "publisher": "National Disaster Management Authority (NDMA)",
+      "reviewStatus": "reviewed",
+      "version": "1.0.0",
+      "lastReviewedDate": "2026-12-11"
+    },
+    {
+      "id": "guide-flood-te",
+      "category": "flood",
+      "lang": "te",
+      "title": "వరదల సమయంలో తక్షణ రక్షణ సూచనలు",
+      "instructions": "నీటి మట్టం పెరిగితే వెంటనే ఎత్తైన సురక్షిత ప్రాంతానికి వెళ్ళండి. ఇంటి మెయిన్ విద్యుత్ స్విచ్ మరియు గ్యాస్ ఆపివేయండి. ప్రవహించే వరద నీటిలో నడవకండి లేదా వాహనాలు నడపకండి.",
+      "source": "NDMA / APSDMA Flood Safety Summary",
+      "publisher": "NDMA / SDMA",
+      "reviewStatus": "reviewed",
+      "version": "1.0.0",
+      "lastReviewedDate": "2026-12-11"
+    },
+    {
+      "id": "guide-cyclone-en",
+      "category": "cyclone",
+      "lang": "en",
+      "title": "Cyclone Preparedness & Shelter Actions",
+      "instructions": "Stay indoors away from glass windows during high winds. Follow official district evacuation orders early. Do not venture out during the calm 'eye' of the cyclone as winds reverse suddenly.",
+      "source": "NDMA Cyclone Guidelines",
+      "publisher": "NDMA",
+      "reviewStatus": "reviewed",
+      "version": "1.0.0",
+      "lastReviewedDate": "2026-12-11"
+    },
+    {
+      "id": "guide-earthquake-en",
+      "category": "earthquake",
+      "lang": "en",
+      "title": "Earthquake: Drop, Cover, and Hold On",
+      "instructions": "Drop onto hands and knees, cover your head and neck under a sturdy table away from windows, and hold on until shaking stops. Do not use elevators. Evacuate to open ground after shaking ends.",
+      "source": "NDMA Earthquake Safety",
+      "publisher": "NDMA",
+      "reviewStatus": "reviewed",
+      "version": "1.0.0",
+      "lastReviewedDate": "2026-12-11"
+    },
+    {
+      "id": "guide-fire-en",
+      "category": "fire",
+      "lang": "en",
+      "title": "Fire Safety & Smoke Evacuation",
+      "instructions": "Stay low under smoke where air is clearer. Use stairs, never elevators. Call 101 (Fire) or 112. If clothes catch fire: Stop, Drop, and Roll.",
+      "source": "NDMA Fire Safety Advisory",
+      "publisher": "NDMA",
+      "reviewStatus": "reviewed",
+      "version": "1.0.0",
+      "lastReviewedDate": "2026-12-11"
+    },
+    {
+      "id": "guide-heatwave-en",
+      "category": "heatwave",
+      "lang": "en",
+      "title": "Heatwave & Lightning Safety",
+      "instructions": "Avoid sun exposure between 12 PM and 3 PM; drink ORS/water regularly. During lightning, seek shelter in a sturdy building and avoid open fields, tall trees, and metal poles.",
+      "source": "NDMA Heatwave & Lightning Guidelines",
+      "publisher": "NDMA",
+      "reviewStatus": "reviewed",
+      "version": "1.0.0",
+      "lastReviewedDate": "2026-12-11"
+    }
+  ],
+  "verifiedResources": [
+    {
+      "id": "res-112",
+      "name": "National Emergency Number (ERSS)",
+      "category": "emergency_services",
+      "phone": "112",
+      "address": "All India (24x7)",
+      "source": "Ministry of Home Affairs (ERSS)",
+      "verificationStatus": "verified_official",
+      "lastVerifiedDate": "2026-12-11"
+    },
+    {
+      "id": "res-108",
+      "name": "Emergency Ambulance Service",
+      "category": "ambulance",
+      "phone": "108",
+      "address": "Statewide 24x7",
+      "source": "National Health Mission",
+      "verificationStatus": "verified_official",
+      "lastVerifiedDate": "2026-12-11"
+    },
+    {
+      "id": "res-101",
+      "name": "Fire & Rescue Services",
+      "category": "fire_station",
+      "phone": "101",
+      "address": "District Fire Control",
+      "source": "State Fire Services",
+      "verificationStatus": "verified_official",
+      "lastVerifiedDate": "2026-12-11"
+    },
+    {
+      "id": "res-1077",
+      "name": "District Disaster Control Room",
+      "category": "relief_center",
+      "phone": "1077",
+      "address": "District Collectorate EOC",
+      "source": "NDMA / SDMA Directory",
+      "verificationStatus": "verified_official",
+      "lastVerifiedDate": "2026-12-11"
+    }
+  ]
+}

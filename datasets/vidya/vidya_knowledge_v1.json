@@ -1,0 +1,522 @@
+{
+  "datasetName": "ZeroAI Omni VidyaMesh Open Educational Pack v1",
+  "originalSource": "ZeroAI Omni Open Educational Curriculum & NCERT/OpenStax-aligned Open Concept Summaries (Sample Curated Pack)",
+  "publisher": "ZeroAI Omni Community Education Initiative",
+  "license": "CC-BY-SA-4.0 (Sample Open Educational Resources)",
+  "downloadDate": "2026-04-01",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "syllabi": [
+    {
+      "id": "syl-school-10-sci",
+      "boardOrUniversity": "State Board / NCERT-Aligned Open Curriculum",
+      "academicYear": "2026-2027",
+      "category": "school",
+      "course": "Secondary School (Class 10)",
+      "semesterOrClass": "Class 10",
+      "subject": "Physical Science & Biology",
+      "version": "1.0.0",
+      "source": "ZeroAI Open Curriculum Reference (CC-BY-SA-4.0)",
+      "license": "CC-BY-SA-4.0",
+      "lastReviewedDate": "2026-04-01",
+      "validationStatus": "reviewed",
+      "units": [
+        {
+          "unitId": "u-sci-1",
+          "title": "Electricity & Ohm's Law",
+          "chapters": [
+            {
+              "chapterId": "ch-ohm",
+              "title": "Electric Current, Potential Difference & Resistance",
+              "topics": [
+                {
+                  "topicId": "top-ohm-law",
+                  "title": "Ohm's Law and Series/Parallel Circuits",
+                  "learningOutcomes": [
+                    "State Ohm's law (V = I * R) and units of voltage, current, and resistance",
+                    "Compute equivalent resistance for series and parallel resistor combinations"
+                  ],
+                  "estimatedMinutes": 45,
+                  "difficulty": "medium"
+                },
+                {
+                  "topicId": "top-power",
+                  "title": "Electric Power & Household Energy Consumption",
+                  "learningOutcomes": [
+                    "Calculate electrical power P = V * I and energy in kWh"
+                  ],
+                  "estimatedMinutes": 35,
+                  "difficulty": "easy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unitId": "u-sci-2",
+          "title": "Life Processes & Nutrition",
+          "chapters": [
+            {
+              "chapterId": "ch-photo",
+              "title": "Photosynthesis & Cellular Respiration",
+              "topics": [
+                {
+                  "topicId": "top-photosynthesis",
+                  "title": "Autotrophic Nutrition & Photosynthesis",
+                  "learningOutcomes": [
+                    "Explain chlorophyll's role, reactants (CO2, H2O), and products (glucose, O2)"
+                  ],
+                  "estimatedMinutes": 40,
+                  "difficulty": "easy"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syl-inter-math",
+      "boardOrUniversity": "Intermediate / +2 Open Reference",
+      "academicYear": "2026-2027",
+      "category": "intermediate",
+      "course": "Intermediate MPC",
+      "semesterOrClass": "Year 1",
+      "subject": "Mathematics",
+      "version": "1.0.0",
+      "source": "OpenStax / ZeroAI Open Math Reference",
+      "license": "CC-BY-4.0",
+      "lastReviewedDate": "2026-04-01",
+      "validationStatus": "reviewed",
+      "units": [
+        {
+          "unitId": "u-math-1",
+          "title": "Calculus Foundations",
+          "chapters": [
+            {
+              "chapterId": "ch-limits",
+              "title": "Limits and Derivatives",
+              "topics": [
+                {
+                  "topicId": "top-derivatives",
+                  "title": "Power Rule & Rate of Change",
+                  "learningOutcomes": [
+                    "Differentiate polynomial functions using the power rule"
+                  ],
+                  "estimatedMinutes": 50,
+                  "difficulty": "medium"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syl-ug-cs-dsa",
+      "boardOrUniversity": "Undergraduate CS Open Syllabus",
+      "academicYear": "2026-2027",
+      "category": "undergraduate",
+      "course": "B.Tech / B.Sc Computer Science",
+      "semesterOrClass": "Semester 3",
+      "subject": "Data Structures & Algorithms",
+      "version": "1.0.0",
+      "source": "ZeroAI Open CS Reference",
+      "license": "CC-BY-SA-4.0",
+      "lastReviewedDate": "2026-04-01",
+      "validationStatus": "reviewed",
+      "units": [
+        {
+          "unitId": "u-dsa-1",
+          "title": "Linear & Tree Structures",
+          "chapters": [
+            {
+              "chapterId": "ch-complexity",
+              "title": "Asymptotic Complexity & Searching",
+              "topics": [
+                {
+                  "topicId": "top-binary-search",
+                  "title": "Binary Search & Time Complexity (O(log n))",
+                  "learningOutcomes": [
+                    "Trace binary search on a sorted array and prove O(log n) worst-case steps"
+                  ],
+                  "estimatedMinutes": 45,
+                  "difficulty": "medium"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syl-comp-aptitude",
+      "boardOrUniversity": "Competitive Exam Open Prep",
+      "academicYear": "2026-2027",
+      "category": "competitive",
+      "course": "State PSC / SSC Quantitative & Reasoning",
+      "semesterOrClass": "Foundation",
+      "subject": "Quantitative Aptitude & Indian Polity Basics",
+      "version": "1.0.0",
+      "source": "ZeroAI Open Competitive Prep",
+      "license": "CC-BY-SA-4.0",
+      "lastReviewedDate": "2026-04-01",
+      "validationStatus": "reviewed",
+      "units": [
+        {
+          "unitId": "u-comp-1",
+          "title": "Percentages, Ratios & Simple Interest",
+          "chapters": [
+            {
+              "chapterId": "ch-pct",
+              "title": "Percentages & Profit/Loss",
+              "topics": [
+                {
+                  "topicId": "top-percentage",
+                  "title": "Percentage Change & Successive Discounts",
+                  "learningOutcomes": [
+                    "Solve percentage increase/decrease and cost-price problems accurately"
+                  ],
+                  "estimatedMinutes": 35,
+                  "difficulty": "easy"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "note-ohm-en",
+      "syllabusId": "syl-school-10-sci",
+      "subject": "Physical Science & Biology",
+      "unitId": "u-sci-1",
+      "chapterId": "ch-ohm",
+      "topicId": "top-ohm-law",
+      "topicTitle": "Ohm's Law and Series/Parallel Circuits",
+      "lang": "en",
+      "noteType": "formula",
+      "title": "Ohm's Law & Resistor Combinations",
+      "content": "At constant temperature, potential difference V across a metallic conductor is directly proportional to current I: V = I * R (Volts = Amperes * Ohms). In series: R_eq = R1 + R2 + ... (current is same). In parallel: 1/R_eq = 1/R1 + 1/R2 + ... (voltage across each branch is same).",
+      "source": "ZeroAI Open Curriculum Reference (CC-BY-SA-4.0)",
+      "author": "VidyaMesh Curriculum Team",
+      "version": "1.0.0",
+      "lastUpdatedDate": "2026-04-01",
+      "validationStatus": "reviewed",
+      "machineTranslated": false
+    },
+    {
+      "id": "note-ohm-te",
+      "syllabusId": "syl-school-10-sci",
+      "subject": "Physical Science & Biology",
+      "unitId": "u-sci-1",
+      "chapterId": "ch-ohm",
+      "topicId": "top-ohm-law",
+      "topicTitle": "ఓం నియమం మరియు శ్రేణి/సమాంతర వలయాలు",
+      "lang": "te",
+      "noteType": "formula",
+      "title": "ఓం నియమం & నిరోధాల సంధానం",
+      "content": "స్థిర ఉష్ణోగ్రత వద్ద వాహకం రెండు చివరల మధ్య పొటెన్షియల్ తేడా V, దాని ద్వారా ప్రవహించే విద్యుత్ ప్రవాహం I కి అనులోమానుపాతంలో ఉంటుంది: V = I * R. శ్రేణి సంధానంలో R_eq = R1 + R2 (విద్యుత్ ప్రవాహం సమానం). సమాంతర సంధానంలో 1/R_eq = 1/R1 + 1/R2 (వోల్టేజ్ సమానం).",
+      "source": "ZeroAI Open Curriculum Reference (CC-BY-SA-4.0)",
+      "author": "VidyaMesh Telugu Curriculum Team",
+      "version": "1.0.0",
+      "lastUpdatedDate": "2026-04-01",
+      "validationStatus": "reviewed",
+      "machineTranslated": false
+    },
+    {
+      "id": "note-photo-en",
+      "syllabusId": "syl-school-10-sci",
+      "subject": "Physical Science & Biology",
+      "unitId": "u-sci-2",
+      "chapterId": "ch-photo",
+      "topicId": "top-photosynthesis",
+      "topicTitle": "Autotrophic Nutrition & Photosynthesis",
+      "lang": "en",
+      "noteType": "summary",
+      "title": "Photosynthesis Core Equation & Steps",
+      "content": "Green plants synthesize glucose from carbon dioxide and water in the presence of sunlight and chlorophyll: 6 CO2 + 6 H2O -> C6H12O6 + 6 O2. Light-dependent reactions occur in thylakoid membranes; the Calvin cycle (light-independent) fixes CO2 in the stroma.",
+      "source": "ZeroAI Open Curriculum Reference (CC-BY-SA-4.0)",
+      "author": "VidyaMesh Curriculum Team",
+      "version": "1.0.0",
+      "lastUpdatedDate": "2026-04-01",
+      "validationStatus": "reviewed",
+      "machineTranslated": false
+    },
+    {
+      "id": "note-photo-te",
+      "syllabusId": "syl-school-10-sci",
+      "subject": "Physical Science & Biology",
+      "unitId": "u-sci-2",
+      "chapterId": "ch-photo",
+      "topicId": "top-photosynthesis",
+      "topicTitle": "స్వయంపోషక పోషణ & కిరణజన్య సంయోగక్రియ",
+      "lang": "te",
+      "noteType": "summary",
+      "title": "కిరణజన్య సంయోగక్రియ సమీకరణం & దశలు",
+      "content": "ఆకుపచ్చని మొక్కలు సూర్యకాంతి మరియు క్లోరోఫిల్ సమక్షంలో కార్బన్ డయాక్సైడ్ మరియు నీటి నుండి గ్లూకోజ్ తయారు చేస్తాయి: 6 CO2 + 6 H2O -> C6H12O6 + 6 O2. కాంతి చర్య థైలకాయిడ్లలో, నిష్కాంతి చర్య (కాల్విన్ చక్రం) స్ట్రోమాలో జరుగుతుంది.",
+      "source": "ZeroAI Open Curriculum Reference (CC-BY-SA-4.0)",
+      "author": "VidyaMesh Telugu Curriculum Team",
+      "version": "1.0.0",
+      "lastUpdatedDate": "2026-04-01",
+      "validationStatus": "reviewed",
+      "machineTranslated": false
+    },
+    {
+      "id": "note-deriv-en",
+      "syllabusId": "syl-inter-math",
+      "subject": "Mathematics",
+      "unitId": "u-math-1",
+      "chapterId": "ch-limits",
+      "topicId": "top-derivatives",
+      "topicTitle": "Power Rule & Rate of Change",
+      "lang": "en",
+      "noteType": "formula",
+      "title": "Derivative Power Rule",
+      "content": "For any real constant n, d/dx (x^n) = n * x^(n - 1). The derivative represents the instantaneous rate of change or slope of the tangent line at x.",
+      "source": "OpenStax / ZeroAI Open Math Reference",
+      "author": "VidyaMesh Curriculum Team",
+      "version": "1.0.0",
+      "lastUpdatedDate": "2026-04-01",
+      "validationStatus": "reviewed",
+      "machineTranslated": false
+    },
+    {
+      "id": "note-bsearch-en",
+      "syllabusId": "syl-ug-cs-dsa",
+      "subject": "Data Structures & Algorithms",
+      "unitId": "u-dsa-1",
+      "chapterId": "ch-complexity",
+      "topicId": "top-binary-search",
+      "topicTitle": "Binary Search & Time Complexity (O(log n))",
+      "lang": "en",
+      "noteType": "definition",
+      "title": "Binary Search Algorithm & Invariant",
+      "content": "Binary search requires a sorted array. It compares the target with the middle element mid = low + floor((high - low) / 2), halving the search interval each iteration. Worst-case time complexity is O(log2 n), auxiliary space is O(1) iteratively.",
+      "source": "ZeroAI Open CS Reference",
+      "author": "VidyaMesh CS Team",
+      "version": "1.0.0",
+      "lastUpdatedDate": "2026-04-01",
+      "validationStatus": "reviewed",
+      "machineTranslated": false
+    },
+    {
+      "id": "note-pct-en",
+      "syllabusId": "syl-comp-aptitude",
+      "subject": "Quantitative Aptitude & Indian Polity Basics",
+      "unitId": "u-comp-1",
+      "chapterId": "ch-pct",
+      "topicId": "top-percentage",
+      "topicTitle": "Percentage Change & Successive Discounts",
+      "lang": "en",
+      "noteType": "revision",
+      "title": "Successive Percentage Change Shortcut",
+      "content": "If a value changes by a% and then b%, net percentage change = a + b + (a * b) / 100. For two successive discounts of d1% and d2%, net discount = d1 + d2 - (d1 * d2) / 100.",
+      "source": "ZeroAI Open Competitive Prep",
+      "author": "VidyaMesh Aptitude Team",
+      "version": "1.0.0",
+      "lastUpdatedDate": "2026-04-01",
+      "validationStatus": "reviewed",
+      "machineTranslated": false
+    }
+  ],
+  "questionBank": [
+    {
+      "id": "q-ohm-mcq-1",
+      "syllabusId": "syl-school-10-sci",
+      "subject": "Physical Science & Biology",
+      "unitId": "u-sci-1",
+      "chapterId": "ch-ohm",
+      "topicId": "top-ohm-law",
+      "type": "mcq",
+      "difficulty": "easy",
+      "lang": "en",
+      "prompt": "According to Ohm's law, if resistance is 5 ohms and current is 2 A, what is the voltage across the resistor?",
+      "options": ["2.5 V", "7 V", "10 V", "20 V"],
+      "correctAnswer": "10 V",
+      "explanation": "Using V = I * R = 2 A * 5 ohms = 10 V.",
+      "source": "ZeroAI Open Curriculum Reference",
+      "aiGenerated": false,
+      "validationStatus": "reviewed"
+    },
+    {
+      "id": "q-ohm-te-1",
+      "syllabusId": "syl-school-10-sci",
+      "subject": "Physical Science & Biology",
+      "unitId": "u-sci-1",
+      "chapterId": "ch-ohm",
+      "topicId": "top-ohm-law",
+      "type": "mcq",
+      "difficulty": "easy",
+      "lang": "te",
+      "prompt": "ఓం నియమం ప్రకారం, నిరోధం 5 ఓంలు మరియు విద్యుత్ ప్రవాహం 2 ఆంపియర్లు అయితే వోల్టేజ్ ఎంత?",
+      "options": ["2.5 V", "7 V", "10 V", "20 V"],
+      "correctAnswer": "10 V",
+      "explanation": "V = I * R = 2 * 5 = 10 V.",
+      "source": "ZeroAI Open Curriculum Reference",
+      "aiGenerated": false,
+      "validationStatus": "reviewed"
+    },
+    {
+      "id": "q-circuit-multi-1",
+      "syllabusId": "syl-school-10-sci",
+      "subject": "Physical Science & Biology",
+      "unitId": "u-sci-1",
+      "chapterId": "ch-ohm",
+      "topicId": "top-ohm-law",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "lang": "en",
+      "prompt": "Select all true statements about resistors connected in parallel:",
+      "options": [
+        "Voltage across each resistor is identical",
+        "Current is identical in every branch regardless of resistance",
+        "Equivalent resistance is smaller than the smallest individual resistor",
+        "1/R_eq equals the sum of reciprocals 1/R_i"
+      ],
+      "correctAnswer": [
+        "Voltage across each resistor is identical",
+        "Equivalent resistance is smaller than the smallest individual resistor",
+        "1/R_eq equals the sum of reciprocals 1/R_i"
+      ],
+      "explanation": "In parallel circuits, voltage is shared equally while current splits inversely with resistance.",
+      "source": "ZeroAI Open Curriculum Reference",
+      "aiGenerated": false,
+      "validationStatus": "reviewed"
+    },
+    {
+      "id": "q-photo-tf-1",
+      "syllabusId": "syl-school-10-sci",
+      "subject": "Physical Science & Biology",
+      "unitId": "u-sci-2",
+      "chapterId": "ch-photo",
+      "topicId": "top-photosynthesis",
+      "type": "true_false",
+      "difficulty": "easy",
+      "lang": "en",
+      "prompt": "True or False: Oxygen released during photosynthesis comes from splitting water molecules during the light-dependent reaction.",
+      "options": ["True", "False"],
+      "correctAnswer": "True",
+      "explanation": "Photolysis of water in thylakoid membranes produces electrons, protons, and O2 gas.",
+      "source": "ZeroAI Open Curriculum Reference",
+      "aiGenerated": false,
+      "validationStatus": "reviewed"
+    },
+    {
+      "id": "q-deriv-fill-1",
+      "syllabusId": "syl-inter-math",
+      "subject": "Mathematics",
+      "unitId": "u-math-1",
+      "chapterId": "ch-limits",
+      "topicId": "top-derivatives",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "lang": "en",
+      "prompt": "The derivative of x^4 with respect to x is _____.",
+      "correctAnswer": "4x^3",
+      "explanation": "By the power rule d/dx(x^n) = n*x^(n-1), d/dx(x^4) = 4x^3.",
+      "source": "OpenStax / ZeroAI Open Math Reference",
+      "aiGenerated": false,
+      "validationStatus": "reviewed"
+    },
+    {
+      "id": "q-bsearch-short-1",
+      "syllabusId": "syl-ug-cs-dsa",
+      "subject": "Data Structures & Algorithms",
+      "unitId": "u-dsa-1",
+      "chapterId": "ch-complexity",
+      "topicId": "top-binary-search",
+      "type": "short_answer",
+      "difficulty": "medium",
+      "lang": "en",
+      "prompt": "What prerequisite must an array satisfy before binary search can be applied?",
+      "correctAnswer": "sorted",
+      "explanation": "Binary search relies on monotonic ordering (sorted array) to discard half the search space each step.",
+      "source": "ZeroAI Open CS Reference",
+      "aiGenerated": false,
+      "validationStatus": "reviewed"
+    },
+    {
+      "id": "q-pct-num-1",
+      "syllabusId": "syl-comp-aptitude",
+      "subject": "Quantitative Aptitude & Indian Polity Basics",
+      "unitId": "u-comp-1",
+      "chapterId": "ch-pct",
+      "topicId": "top-percentage",
+      "type": "numerical",
+      "difficulty": "medium",
+      "lang": "en",
+      "prompt": "A textbook priced at 200 receives two successive discounts of 10% and 10%. What is the final selling price?",
+      "correctAnswer": 162,
+      "numericalTolerance": 0.01,
+      "explanation": "After first 10%: 180. After second 10% off 180: 180 - 18 = 162.",
+      "source": "ZeroAI Open Competitive Prep",
+      "aiGenerated": false,
+      "validationStatus": "reviewed"
+    }
+  ],
+  "skillPaths": [
+    {
+      "id": "skill-python-core",
+      "category": "Programming",
+      "level": "beginner",
+      "title": "Python Problem Solving for Students",
+      "titleTe": "విద్యార్థుల కోసం పైథాన్ ప్రోగ్రామింగ్",
+      "description": "Learn variables, loops, functions, and file handling with offline-first practice exercises.",
+      "modules": [
+        {
+          "moduleId": "py-m1",
+          "title": "Control Flow & Functions",
+          "exercises": ["Write a prime-number checker", "Compute factorial iteratively and recursively"],
+          "miniProject": "CLI Student Marks & Grade Calculator"
+        },
+        {
+          "moduleId": "py-m2",
+          "title": "Lists, Dictionaries & JSON",
+          "exercises": ["Word frequency counter", "Group student scores by subject"],
+          "miniProject": "Offline Flashcard Quizzer in Python"
+        }
+      ],
+      "source": "ZeroAI Open Skill Curriculum",
+      "lastUpdatedDate": "2026-04-01"
+    },
+    {
+      "id": "skill-web-dev",
+      "category": "Web Development",
+      "level": "intermediate",
+      "title": "Accessible Offline-First Web Apps",
+      "titleTe": "ఆఫ్‌లైన్-ఫస్ట్ వెబ్ యాప్ అభివృద్ధి",
+      "description": "Build semantic HTML, responsive CSS, TypeScript state, and IndexedDB persistence.",
+      "modules": [
+        {
+          "moduleId": "web-m1",
+          "title": "Semantic HTML & Responsive Grids",
+          "exercises": ["Build an accessible form with ARIA labels", "Responsive card layout for 360px screens"],
+          "miniProject": "Offline Study Note Organizer"
+        }
+      ],
+      "source": "ZeroAI Open Skill Curriculum",
+      "lastUpdatedDate": "2026-04-01"
+    },
+    {
+      "id": "skill-digital-literacy",
+      "category": "Practical Digital & Financial Literacy",
+      "level": "beginner",
+      "title": "Safe Digital Payments, Phishing Defense & Study Tools",
+      "titleTe": "సురక్షిత డిజిటల్ చెల్లింపులు & సైబర్ భద్రత",
+      "description": "Essential digital safety, spotting OTP/UPI scams, and organizing study documents.",
+      "modules": [
+        {
+          "moduleId": "dig-m1",
+          "title": "Digital Safety & Scam Recognition",
+          "exercises": ["Identify spoofed SMS links", "Verify official .gov.in / .edu domains"],
+          "miniProject": "Community Cyber Hygiene Checklist"
+        }
+      ],
+      "source": "ZeroAI Open Skill Curriculum",
+      "lastUpdatedDate": "2026-04-01"
+    }
+  ]
+}

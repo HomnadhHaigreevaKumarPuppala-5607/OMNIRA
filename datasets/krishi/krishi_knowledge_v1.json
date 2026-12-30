@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "datasetName": "ZeroAI Omni KrishiAI Curated Reference Dataset",
+  "version": "1.0.0",
+  "originalSource": "ICAR / State Agricultural University Public Extension Bulletins & Govt Open Advisories (Normalized Reference)",
+  "publisher": "ZeroAI Omni Agriculture Curation Team",
+  "license": "CC-BY-4.0 (Reference Extension Summaries)",
+  "downloadDate": "2026-12-11",
+  "lastReviewedDate": "2026-12-11",
+  "validationStatus": "reviewed",
+  "regionCoverage": ["Andhra Pradesh", "Telangana", "South India"],
+  "languages": ["en", "te"],
+  "crops": [
+    {
+      "id": "crop-paddy-kharif",
+      "nameEn": "Paddy (Rice)",
+      "nameTe": "వరి (Paddy)",
+      "seasons": ["kharif", "rabi"],
+      "suitableSoils": ["clay", "clay_loam", "alluvial"],
+      "waterRequirement": "high",
+      "durationDays": "120-150",
+      "regions": ["Andhra Pradesh", "Telangana"],
+      "precautionsEn": "Avoid water stagnation during active tillering >5cm; drain before harvest.",
+      "precautionsTe": "పిలకల దశలో 5 సెం.మీ కంటే ఎక్కువ నీరు నిలవకుండా చూడండి; కోతకు ముందు నీరు తీసివేయండి.",
+      "source": "ANGRAU / ICAR Rice Extension Guide",
+      "lastUpdated": "2026-12-11"
+    },
+    {
+      "id": "crop-cotton-kharif",
+      "nameEn": "Cotton",
+      "nameTe": "పత్తి (Cotton)",
+      "seasons": ["kharif"],
+      "suitableSoils": ["black_cotton", "clay_loam", "loam"],
+      "waterRequirement": "medium",
+      "durationDays": "150-180",
+      "regions": ["Andhra Pradesh", "Telangana"],
+      "precautionsEn": "Monitor bollworm with pheromone traps; ensure drainage in heavy black soils.",
+      "precautionsTe": "ఫెరోమోన్ ట్రాప్‌లతో గులాబీ రంగు పురుగును గమనించండి; నల్ల రేగడి నేలల్లో మురుగునీటి వసతి కల్పించండి.",
+      "source": "CICR / PJTSAU Cotton Package of Practices",
+      "lastUpdated": "2026-12-11"
+    },
+    {
+      "id": "crop-groundnut-rabi",
+      "nameEn": "Groundnut",
+      "nameTe": "వేరుశనగ (Groundnut)",
+      "seasons": ["rabi", "kharif"],
+      "suitableSoils": ["sandy_loam", "red_soil", "loam"],
+      "waterRequirement": "low_to_medium",
+      "durationDays": "105-120",
+      "regions": ["Andhra Pradesh", "Telangana"],
+      "precautionsEn": "Critical irrigation at pegging and pod development; avoid waterlogging.",
+      "precautionsTe": "ఊడలు దిగే మరియు కాయ ఏర్పడే దశలో నీటి తడులు అవసరం; నీరు నిలవకూడదు.",
+      "source": "ICAR-DGR Groundnut Advisory",
+      "lastUpdated": "2026-12-11"
+    },
+    {
+      "id": "crop-redgram-kharif",
+      "nameEn": "Red Gram (Tur / Pigeonpea)",
+      "nameTe": "కందులు (Red Gram)",
+      "seasons": ["kharif"],
+      "suitableSoils": ["red_soil", "black_cotton", "loam"],
+      "waterRequirement": "low",
+      "durationDays": "150-170",
+      "regions": ["Andhra Pradesh", "Telangana"],
+      "precautionsEn": "Drought-tolerant; sensitive to waterlogging. Intercrop with groundnut or greengram.",
+      "precautionsTe": "వర్షాధార పంటలకు అనుకూలం; నీరు నిలవడాన్ని తట్టుకోదు.",
+      "source": "IIPR / ANGRAU Pulses Bulletin",
+      "lastUpdated": "2026-12-11"
+    }
+  ],
+  "pests": [
+    {
+      "id": "pest-bph-paddy",
+      "cropId": "crop-paddy-kharif",
+      "cropNameEn": "Paddy (Rice)",
+      "nameEn": "Brown Planthopper (BPH)",
+      "nameTe": "సుడిదోమ (BPH)",
+      "plantPart": "stem_base",
+      "symptomsEn": "Yellowing and drying of plants in circular patches (hopperburn); insects at base of tillers.",
+      "symptomsTe": "మొక్కలు వలయాకారంలో పసుపు రంగులోకి మారి ఎండిపోవడం; దుబ్బుల అడుగు భాగంలో దోమలు.",
+      "ipmGuidanceEn": "Drain standing water for 2-3 days, avoid excess nitrogen, conserve spiders/mirid bugs, and consult local KVK before any chemical spray.",
+      "ipmGuidanceTe": "2-3 రోజులు నీరు తీసివేయండి, అధిక నత్రజని వాడకండి, మిత్ర పురుగులను కాపాడండి మరియు మందుల పిచికారీకి ముందు KVK నిపుణులను సంప్రదించండి.",
+      "source": "ICAR-IIRR Pest Management Advisory",
+      "lastUpdated": "2026-12-11"
+    },
+    {
+      "id": "pest-pink-bollworm",
+      "cropId": "crop-cotton-kharif",
+      "cropNameEn": "Cotton",
+      "nameEn": "Pink Bollworm",
+      "nameTe": "గులాబీ రంగు పురుగు",
+      "plantPart": "bolls_flowers",
+      "symptomsEn": "Rosette flowers, bored bolls with pink larvae inside, stained lint.",
+      "symptomsTe": "గులాబీ ఆకారపు పూలు, కాయల్లో రంధ్రాలు మరియు లోపల గులాబీ రంగు పురుగులు.",
+      "ipmGuidanceEn": "Install 4-5 pheromone traps/acre, destroy infested/fallen bolls, avoid extending crop beyond 180 days, consult KVK for threshold-based action.",
+      "ipmGuidanceTe": "ఎకరానికి 4-5 ఫెరోమోన్ ట్రాప్‌లు అమర్చండి, రాలిన కాయలను నాశనం చేయండి, 180 రోజులు దాటి పంటను ఉంచవద్దు.",
+      "source": "CICR IPM Guidelines",
+      "lastUpdated": "2026-12-11"
+    }
+  ],
+  "knowledgeDocs": [
+    {
+      "id": "doc-soil-ph-basics",
+      "topic": "soil",
+      "crop": "general",
+      "season": "all",
+      "region": "South India",
+      "lang": "en",
+      "title": "Understanding Soil pH and Soil Health Card Testing",
+      "content": "Neutral soil pH (6.5-7.5) supports optimal nutrient uptake for most crops. Acidic soils (<6.0) may reduce phosphorus availability; alkaline soils (>8.0) can limit iron and zinc uptake. Always test soil at a certified Soil Testing Lab or Krishi Vigyan Kendra (KVK) before applying amendments.",
+      "source": "Soil Health Card Scheme Educational Guide",
+      "lastReviewedDate": "2026-12-11",
+      "validationStatus": "reviewed"
+    },
+    {
+      "id": "doc-soil-ph-te",
+      "topic": "soil",
+      "crop": "general",
+      "season": "all",
+      "region": "Andhra Pradesh",
+      "lang": "te",
+      "title": "నేల pH మరియు భూసార పరీక్ష అవగాహన",
+      "content": "సాధారణ పంటలకు నేల pH 6.5 నుండి 7.5 మధ్య ఉండటం ఉత్తమం. ఆమ్ల నేలల్లో (<6.0) భాస్వరం లోపం, క్షార నేలల్లో (>8.0) జింక్ మరియు ఇనుము లోపాలు రావచ్చు. ఎరువుల మోతాదు నిర్ణయించే ముందు సమీపంలోని KVK లేదా భూసార పరీక్ష కేంద్రంలో నేల పరీక్ష చేయించండి.",
+      "source": "Soil Health Card Scheme Educational Guide (Telugu)",
+      "lastReviewedDate": "2026-12-11",
+      "validationStatus": "reviewed"
+    },
+    {
+      "id": "doc-irrigation-drip",
+      "topic": "irrigation",
+      "crop": "general",
+      "season": "all",
+      "region": "South India",
+      "lang": "en",
+      "title": "Drip Irrigation & Water Conservation",
+      "content": "Drip irrigation delivers water directly to the root zone, reducing evaporation losses compared to flood irrigation. Irrigate early morning or late evening, check emitter clogging weekly, and avoid over-irrigation to prevent root rot and nutrient leaching.",
+      "source": "PMKSY Per Drop More Crop Extension Note",
+      "lastReviewedDate": "2026-12-11",
+      "validationStatus": "reviewed"
+    }
+  ],
+  "schemesAndResources": [
+    {
+      "id": "res-pm-kisan",
+      "nameEn": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "nameTe": "పీఎం-కిసాన్",
+      "category": "scheme",
+      "region": "All India",
+      "eligibilityEn": "Landholding farmer families subject to official scheme exclusion criteria; verify at official portal or local village secretariat.",
+      "officialSource": "Ministry of Agriculture & Farmers Welfare",
+      "referenceUrl": "https://pmkisan.gov.in/",
+      "lastVerifiedDate": "2026-12-11"
+    },
+    {
+      "id": "res-kvk-guntur",
+      "nameEn": "Krishi Vigyan Kendra (KVK) — Lam, Guntur",
+      "nameTe": "కృషి విజ్ఞాన కేంద్రం (KVK) — లాం, గుంటూరు",
+      "category": "kvk_soil_lab",
+      "region": "Guntur, Andhra Pradesh",
+      "eligibilityEn": "Open to farmers for soil testing guidance, pest clinic consultation, and seasonal advisories.",
+      "officialSource": "ANGRAU / ICAR KVK Directory",
+      "referenceUrl": "https://kvk.icar.gov.in/",
+      "lastVerifiedDate": "2026-12-11"
+    }
+  ]
+}

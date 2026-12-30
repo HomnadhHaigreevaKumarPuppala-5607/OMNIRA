@@ -1,0 +1,21 @@
+{
+  "name": "OMNIRA — One Intelligence. Infinite Possibilities.",
+  "short_name": "OMNIRA",
+  "description": "OMNIRA — An AI product by BlueSky Intelligence. One Intelligence. Infinite Possibilities.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0D0D",
+  "theme_color": "#0D0D0D",
+  "icons": [
+    {
+      "src": "/logo-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
